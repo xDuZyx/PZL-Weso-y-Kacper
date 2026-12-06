@@ -1,5 +1,5 @@
 namespace TaskFlow.Api.Models;
-public enum TaskStatus {
+public enum TaskItemStatus {
     Todo,
     InProgress,
     Done
